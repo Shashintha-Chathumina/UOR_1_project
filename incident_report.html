@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="Incident_report.js"></script>
+    <link rel="stylesheet" type="text/css" href="incident_report.css">
+</head>
+
+<body>
+    <div class="pg_center">
+    <form id="report" name="report" onsubmit=" return found()">
+        <fieldset id="field">
+            <legend id="leg">Report an incident</legend>
+            <br>
+            Location
+            <br><br>
+            <input type="text" id="location" name="location" required>
+            <br><br>
+            Type of incident
+            <br>   <br>
+            <input type="text" id="incident" name="incident">
+            <br><br>
+            Severity
+            <br><br>
+
+            <input type="radio" value="Low" name="risk">Low
+            <input type="radio" value="Medium" name="risk">Medium
+            <input type="radio"  value="High" name="risk">High
+            <br><br>
+            Email
+            <br><br>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            <input type="submit" id="submit" name="submit" class="submit">
+
+        </fieldset>
+    </form>
+    <br><br>
+    <section id="notice" name="notice">
+        <h2>Aftermath protocol</h2>
+        <p>Once your report is submitted, our team will review the details and take appropriate
+            action. You will recieve a confirmation email with the next step. Contact local Authorities
+            immeadiately if you are in immediate danger.
+            <br><br>
+            Remember to stay safe and follow official guidance.
+            We appreciate Your Diligence in helping us maintain a safe environment for everyone.
+        </p>
+
+    </section>
+    </div>
+</body>
+
+</html>
